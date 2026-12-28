@@ -34,7 +34,7 @@ Zákon má článkovú štruktúru. Čl. I obsahuje vlastnú úpravu ochrany pre
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je presne podľa zdroja bez skracovania. Výklad je vecný a vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady uvedené vo výklade sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je presne podľa zdroja bez skracovania. Výklad je vecný a vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady uvedené vo výklade sú fiktívne.
 
 ## Licencia
 
