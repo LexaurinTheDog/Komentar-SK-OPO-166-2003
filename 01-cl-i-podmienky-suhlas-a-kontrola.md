@@ -67,6 +67,14 @@ Odsek 6 ukladá príslušníkom a zamestnancom, ktorí plnia úlohy technického
 - *NS SR* [8Sžhk/1/2017](https://obcan.justice.sk/content/public/item/49b42a29-34ce-4873-94c9-0e751a515b0c) — 20. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžhk-1-2017.md)
   > „V oboch prípadoch, na ktoré sa sťažovateľ odvoláva, bol dôkaz získaný použitím ITP využitý v správnom konaní takým štátnym orgánom, ktorý zákon (§ 2 ods. 2 zákona č. 166/2003 Z.z. výslovne oprávňuje na použitie ITP (políciou a colným orgánom). Colná správa a Policajný zbor sú štátne orgány, ktoré na rozdiel od žalovaného správneho orgánu môžu použiť ITP a plnia úlohy vymedzené v § 3 ods. 1 zákona č. 166/2003 Z.z. Nadriadení policajta a colníka, ktorí pri výkone svojej disciplinárnej právomoci v disciplinárnom konaní využili poznatky získané pomocou ITP, sa s obsahom takto vyhotovených záznamov zoznámili v rámci plnenia svojich služobných povinností.“
 
+**Spôsob použitia obecnej kamery.** Krajský súd pri odseku 1 zdôraznil utajený spôsob použitia zariadenia. Zo správy obce a listín o kamerovom systéme zistil, že sledované miesta boli označené a systém slúžil na prevenciu kriminality. V tejto veci ho preto nepovažoval za informačno-technický prostriedok v zmysle zákona.
+
+*Krajský súd v Prešove, uznesenie zo dňa 7. 9. 2016, [9To/18/2016](https://obcan.justice.sk/content/public/item/f836fd6f-f4e2-4723-9570-c1ebf29c6be7), ECLI:SK:KSPO:2016:8713010614.3.*
+
+**Verejne označený priestor a účel nahrávky.** Najvyšší súd vychádzal z označenia monitorovaných miest, vedomosti obvineného o kamere aj z použitia záznamu na objasnenie jeho konania. Použitie tohto obecného systému nepovažoval za utajené a na posudzovaný prípad zákon č. 166/2003 Z. z. nevztiahol.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [4Tdo/81/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126907), ECLI:SK:NSSR:2020:8713010614.1.*
+
 ### § 3
 
 **Znenie predpisu:**
@@ -139,6 +147,12 @@ Odsek 6 robí zo sudcu priebežný kontrolný orgán: je povinný sústavne skú
   >
   > „Vzhľadom na absenciu tohto rozhodnutia, ktorým by mal byť … písomný súhlas … udelený v zmysle § 4 ods. 1 zákona č. 166/2003 Z. z., nemožno dospieť k záveru, že dôkaz … bol vykonaný zákonným spôsobom, pokiaľ nemožno dôkazne posúdiť primárne otázku jeho získania zákonným spôsobom.“
 
+**Odôvodnenie súhlasu a označenie sudcu**
+
+Ústavný súd preskúmal súhlas Krajského súdu v Bratislave z 26. januára 2006. Odkaz na zákonné vymedzenie úloh Slovenskej informačnej služby (SIS) bez uvedenia konkrétnych skutočností nevysvetľoval, prečo bol zásah do súkromia opodstatnený. Sťažovateľ sa o obsahu súhlasu dozvedel až s časovým odstupom. Práve pri takejto následnej kontrole musí byť z rozhodnutia možné zistiť dôvody zásahu aj to, kto ho povolil. Na tlačive chýbalo meno a funkcia sudcu a podpis bol nečitateľný. Ústavný súd súhlas zrušil.
+
+*ÚS SR, III. ÚS 490/2015, 2. 2. 2016, [ECLI:SK:USSR:2016:3.US.490.2015.1](https://www.ustavnysud.sk/docDownload/2e45a477-3f10-453a-ac9b-5d7474b3e92b), nález, výroky 1 a 2 a odôvodnenie k § 4 ods. 3 písm. c) v znení posudzovanom súdom.*
+
 ### § 4a — Príslušnosť súdu
 
 **Znenie predpisu:**
@@ -162,9 +176,13 @@ Príklad: Colná správa zamýšľa použiť prostriedok v súvislosti s činnos
 - *NSS SR* [6Sžk/28/2021](https://obcan.justice.sk/content/public/item/a820f9e1-3bb6-4bd3-bbb8-484db18a5deb) — 26. 1. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-28-2021.md)
   > „Vydanie príkazu v zmysle § 85 ods. 9 zákona č. 30/2019 Z.z. (rovnako tak tomu bolo aj podľa § 15b ods. 8 zákona č. 171/2005 Z.z.) v spojení s § 4a zákona č. 166/2003 Z.z. o ochrane súkromia pred neoprávneným použitím informačno-technických prostriedkov a o zmene a doplnení niektorých zákonov (zákon o ochrane pred odpočúvaním) prislúcha krajskému súdu miestne príslušnému podľa obvodu v ktorom má sídlo žiadateľ o vydanie súhlasu na ich použitie alebo jeho organizačný útvar.“
   *Poznámka:* Rozhodnutie sa týka príkazov na blokovanie zakázanej ponuky podľa zákona o hazardných hrách, pri ktorých sa príslušnosť súdu určuje podľa § 4a.
-- *NS SR* [6To/6/2017](https://www.nsud.sk/data/att/917/683064.95e389.pdf) — 14. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6To-6-2017.md)
+- *NS SR* [6To/6/2017](https://www.nsud.sk/data/att/917/683064.95e389.pdf) — 14. 11. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6To-6-2017.md)
   > „Sudca pre prípravné konanie špecializovaného trestného súdu si zrejme neuvedomil, že rozhodnutie sudcu pre prípravné konanie Krajského súdu v Bratislave je nezákonné. Bolo totiž vydané nepríslušným súdom - sudcom (§ 4, § 4a zák. č. 166/2003 Z.z.) a to na základe žiadosti inšpekcie MV SR … bez toho, aby táto žiadosť bola predložená aj príslušnému prokurátorovi.“
   *Poznámka:* Vec patrila do pôsobnosti Špecializovaného trestného súdu (korupčná trestná činnosť), súhlas na použitie ITP však vydal krajský súd.
+
+**Osobitná pôsobnosť súdu pri kontrole príkazov.** V korupčnej veci NS poukázal aj na výnimku z príslušnosti krajského súdu podľa § 4a. Príslušnosť sudcu na konkrétne úkony v trestnom konaní posudzoval podľa § 24 Trestného poriadku. Pri čítaní odkazu na § 4a treba zachovať hranicu pôsobnosti zákona podľa § 1 ods. 2.
+
+*NS SR, rozsudok zo dňa 15. 11. 2016, [1To/3/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=152112), ECLI:SK:NSSR:2016:9513100195.2.*
 
 ### § 5
 
@@ -246,11 +264,37 @@ Príklad: pri zákonnom odpočúvaní podozrivého v súvislosti s trestnou čin
   > „Napokon, nie je dôvod, aby režim Trestného poriadku vyžadoval v danom ohľade, t. j. pre použiteľnosť zákonne získaných informácií aj v inej trestnej veci, „prísnejšie“ kritéria ako zákon 166/2003 Z. z. … podľa ktorého sa postupuje v čase, keď ešte existujúce poznatky neodôvodňujú ani len postup podľa Trestného poriadku (teda nejde ešte ani o postup pred začatím trestného stíhania) - ide rozhodne o intenzívnejší zásah do práv dotknutých osôb.“
   >
   > „Konkrétne je potrebné v tejto súvislosti poukázať na vetu druhú § 7 ods. 2 zákona č. 166/2003 Z. z., v súlade s ktorou informácie získané použitím informačno-technického prostriedku, ktoré sa nevzťahujú na dôvody jeho použitia uvedeného v žiadosti, sa môžu použiť ako dôkaz v trestnom konaní, len ak sa týkajú trestnej činnosti, v súvislosti s ktorou možno použiť informačno-technický prostriedok.“
-- *NS SR* [6To/6/2017](https://www.nsud.sk/data/att/917/683064.95e389.pdf) — 14. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6To-6-2017.md)
+- *NS SR* [6To/6/2017](https://www.nsud.sk/data/att/917/683064.95e389.pdf) — 14. 11. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6To-6-2017.md)
   > „Z citovaného je zrejmé, že sudca pre prípravné konanie krajského súdu nebol vôbec oprávnený na rozhodnutie o použití ITP v tejto veci. To znamená, že rozhodnutie sudcu krajského súdu je nezákonné. Keďže sudca pre prípravné konanie špecializovaného trestného súdu v príkazoch na vyhotovenie zvukových, obrazových a zvukovo-obrazových záznamov odôvodnil aj týmto nezákonným rozhodnutím sudcu nepríslušného krajského súdu a tiež obsahom takto získaných záznamov, tieto príkazy a na podklade nich získané záznamy sú tiež nezákonné. Prvostupňový súd mal preto toto rozhodnutie sudcu pre prípravné konanie krajského súdu a na základe neho získané záznamy vylúčiť z dokazovania a k nemu vôbec neprihliadať (§ 7 ods. 3 zák. č. 166/2003 Z.z.).“
   >
   > „Nakoľko však špecializovaný trestný súd napadnutý rozsudok oprel aj o takto nezákonné získané, vykonané a vyhodnotené dôkazy, stal sa aj tento rozsudok nezákonným.“
   *Poznámka:* Ide o aplikáciu § 7 ods. 3 na súhlas vydaný vecne nepríslušným súdom (vec patrila do pôsobnosti Špecializovaného trestného súdu).
+
+**Kto má konať a ktoré materiály treba zničiť**
+
+**Kontrola krajským súdom.** V konaní vedenom proti krajskému súdu ústavný súd rozlíšil podnet na konanie a právomoc vydať záväzný príkaz. Krajský súd mal podať podnet Slovenskej informačnej službe (SIS). Podľa posudzovanej úpravy nemohol sám zničiť materiály uchovávané SIS ani jej prikázať ich zničenie. Ústavnej sťažnosti proti krajskému súdu ústavný súd nevyhovel.
+
+**Náprava voči SIS.** Po povolení obnovy v obmedzenom rozsahu v dvoch veciach ústavný súd uložil povinnosť priamo SIS. Medzi primárne materiály zaradil aj kópie záznamov, doslovné prepisy a ich kópie. Pri analytických zápisoch, správach a zhrnutiach skúmal, či obsahujú osobné údaje sťažovateľa alebo odhaľujú jeho súkromie. Výlučne technické alebo všeobecné údaje, ktoré nespĺňajú ani jedno kritérium, z povinnosti vylúčil. Pri identifikácii odvodených materiálov pripustil využitie metaúdajov a registratúrnych údajov v kombinácii s analýzou obsahu. Príkaz sa vzťahoval na materiály v dispozícii SIS. Pri materiáloch u iných subjektov vyžadoval individuálny postup.
+
+**Samostatná sťažnosť na nečinnosť.** V ďalšej veci ústavný súd obnovu nepovolil. Sťažovateľ však osobitne napadol nezničenie materiálov zo strany SIS. Ústavný súd jej v tomto konaní prikázal materiály bezodkladne zničiť a písomne o tom sťažovateľa informovať. Pevnú lehotu vyjadrenú počtom dní, týždňov alebo mesiacov neurčil.
+
+*ÚS SR, III. ÚS 611/2022, 29. 3. 2023, [ECLI:SK:USSR:2023:3.US.611.2022.1](https://www.ustavnysud.sk/docDownload/cdb8a4f0-2a32-40d9-addb-77b52f10707c), nález, body 9 až 15.*
+
+*ÚS SR, III. ÚS 117/2023, 12. 10. 2023, [ECLI:SK:USSR:2023:3.US.117.2023.2](https://www.ustavnysud.sk/docDownload/23235c96-0179-4f42-b3f8-ee341d9c907b), nález, výroky 1 až 4.*
+
+*ÚS SR, III. ÚS 97/2012, 15. 5. 2024, [ECLI:SK:USSR:2024:3.US.97.2012.1](https://www.ustavnysud.sk/docDownload/4bf8db03-83ca-4657-87b8-80cee5fd37ef), nález, výroky 1 a 2 a body 40 až 49.*
+
+*ÚS SR, III. ÚS 490/2015, 21. 8. 2024, [ECLI:SK:USSR:2024:3.US.490.2015.2](https://www.ustavnysud.sk/docDownload/e8f49aad-0f5c-4d9d-bd8b-0e0b1bfc88fa), nález, výroky 1 a 2 a body 49 až 61.*
+
+*ÚS SR, II. ÚS 141/2023, 19. 11. 2024, [ECLI:SK:USSR:2024:2.US.141.2023.1](https://www.ustavnysud.sk/docDownload/fe8ad186-6c56-421a-b595-016f22c57b39), nález, body 74 až 86.*
+
+*ÚS SR, II. ÚS 49/2024, 29. 1. 2025, [ECLI:SK:USSR:2025:2.US.49.2024.1](https://www.ustavnysud.sk/docDownload/92d0b6a2-0400-468d-9f19-29dacdb13bdb), nález, výroky 1 a 2 a body 41, 42 a 64 až 71.*
+
+**Čo má obsahovať písomná informácia.** Povinnosť informovať sťažovateľa ústavný súd uložil ako súčasť nápravy porušenia jeho práv. V bode 69 výslovne uviedol, že táto povinnosť nevyplýva z § 7 ods. 3. SIS mala jasne potvrdiť zničenie primárneho aj sekundárneho materiálu týkajúceho sa sťažovateľa a uviesť, kedy k nemu došlo. Informácia mala zahŕňať aj prípadné zničenie pred vydaním nálezu. V takto vymedzenom rozsahu ju podľa súdu nebolo možné utajiť.
+
+**Rozsah úspechu sťažovateľa.** Nález z 29. januára 2025 vyslovil okrem iného porušenie čl. 19 ods. 2 ústavy a čl. 10 ods. 2 listiny. Vo výroku však zostala bez rozhodnutia námietka podľa prvých odsekov týchto článkov. V dopĺňacom náleze ústavný súd doplnil štvrtý výrok a vo zvyšku sťažnosti nevyhovel. Pretrvávajúce nezničenie materiálov posúdil ako zásah do súkromného života. Sťažovateľ osobitne neodôvodnil zásah do dôstojnosti, cti, dobrej povesti alebo ochrany mena. Príkaz zničiť materiály a písomne informovať sťažovateľa zostal zachovaný.
+
+*ÚS SR, II. ÚS 49/2024, 11. 3. 2025, [ECLI:SK:USSR:2025:2.US.49.2024.2](https://www.ustavnysud.sk/docDownload/c167b681-7bb9-4c16-82a4-337baf2f57d1), dopĺňací nález, doplnený výrok 4 a body 2 až 4.*
 
 ### § 8
 
